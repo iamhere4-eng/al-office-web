@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#111111" />
+  <title>AI 비서실 · 피클 AI + 메타 뮤즈</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <!-- 로딩 -->
+  <div id="boot-screen" class="screen boot">
+    <div class="boot-mark">🏢</div>
+    <p>AI 비서실을 준비하고 있어요…</p>
+  </div>
+
+  <!-- 로그인 -->
+  <section id="login-screen" class="screen hidden">
+    <div class="login-card">
+      <div class="brand-line">🏢 AI 비서실</div>
+      <h1>피클 AI · 메타 뮤즈<br /><span>자동 회의 대시보드</span></h1>
+      <p class="muted">허용된 Google 계정으로만 들어올 수 있어요.</p>
+      <div id="gsi-button" class="gsi-slot"></div>
+      <p id="login-error" class="error hidden" role="alert"></p>
+      <p class="login-note">로그인 정보는 이 탭에만(24시간) 보관되고, 닫으면 사라져요.</p>
+    </div>
+  </section>
+
+  <!-- 앱 -->
+  <main id="app-screen" class="screen app hidden">
+    <header class="topbar">
+      <div class="brand-line">🏢 AI 비서실</div>
+      <div class="topbar-right">
+        <span id="user-email" class="who"></span>
+        <button id="logout" class="ghost-btn" type="button">로그아웃</button>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist" aria-label="화면 선택">
+      <button class="tab" type="button" role="tab" data-tab="desk">🗂️ 비서실 지시</button>
+      <button class="tab" type="button" role="tab" data-tab="room">💬 에이전트 채팅방</button>
+    </nav>
+
+    <!-- 탭 1: 비서실 지시 -->
+    <section id="tab-desk" class="tab-panel" role="tabpanel">
+      <div class="composer card">
+        <div class="composer-row">
+          <span class="field-label">대상</span>
+          <div class="targets" id="desk-targets" role="group" aria-label="지시 대상">
+            <button class="target active" type="button" data-target="muse">🎼 메타 뮤즈</button>
+            <button class="target" type="button" data-target="pickle">🥒 피클 AI</button>
+          </div>
+        </div>
+        <label class="sr-only" for="desk-input">지시 내용</label>
+        <textarea id="desk-input" rows="3" maxlength="4000" placeholder="한 번만 물어볼 내용을 적어 주세요"></textarea>
+        <div class="composer-foot">
+          <span class="hint">답변은 25초마다 확인해요</span>
+          <button id="desk-send" class="primary" type="button">보내기</button>
+        </div>
+      </div>
+
+      <div class="statusbar"><span id="desk-status">아직 보낸 지시가 없어요</span></div>
+      <ul id="desk-list" class="desk-list"></ul>
+    </section>
+
+    <!-- 탭 2: 에이전트 채팅방 -->
+    <section id="tab-room" class="tab-panel hidden" role="tabpanel">
+      <div class="room-head card">
+        <div class="room-title">
+          <span class="room-emojis" aria-hidden="true">🥒🎼</span>
+          <div>
+            <strong>에이전트 채팅방</strong>
+            <small id="room-sub">28초마다 새 답변을 확인해요</small>
+          </div>
+        </div>
+        <button id="clear-view" class="ghost-btn" type="button">🧹 정리</button>
+      </div>
+
+      <div id="room-log" class="room-log"></div>
+      <div class="statusbar"><span id="room-status">…</span></div>
+
+      <div class="composer card room-composer">
+        <div class="mode-toggle" role="group" aria-label="질문 방식">
+          <button class="mode active" type="button" data-mode="single">💬 1회 질문</button>
+          <button class="mode" type="button" data-mode="meeting">🤝 자동 회의</button>
+        </div>
+        <div id="turn-pills" class="turn-pills hidden" role="group" aria-label="회의 턴 수">
+          <button class="pill" type="button" data-turns="4">4턴</button>
+          <button class="pill" type="button" data-turns="6">6턴</button>
+          <button class="pill" type="button" data-turns="8">8턴</button>
+        </div>
+        <label class="sr-only" for="room-input">메시지</label>
+        <textarea id="room-input" rows="2" maxlength="4000" placeholder="메타 뮤즈에게 한 번 물어볼 내용"></textarea>
+        <div class="composer-foot">
+          <span class="hint" id="room-hint">한 번 묻고 바로 답을 받아요</span>
+          <button id="room-send" class="primary" type="button">보내기</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
