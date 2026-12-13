@@ -551,17 +551,35 @@
       await syncFeed();
       enterApp();
     } catch (err) {
-      if (err.status === 403) {
+      // Cause-first messages: an ApiError carries the HTTP status and the server
+      // detail (e.g. invalid_google_token); a fetch failure arrives as status 0.
+      const status = err && typeof err.status === "number" ? err.status : 0;
+      const detail = err && typeof err.message === "string" ? err.message.trim() : "";
+      if (status === 403) {
         error.textContent =
-          err.message === "email_not_allowed"
+          detail === "email_not_allowed"
             ? "이 계정은 허용 목록(ALLOWED_EMAILS)에 없어요."
             : "이 Google 계정은 확인되지 않았어요.";
-      } else if (err.status === 429) {
+      } else if (status === 429) {
         error.textContent = "시도가 너무 잦아요. 잠시 후 다시 로그인해 주세요.";
+      } else if (status === 401) {
+        error.textContent =
+          "Google 로그인 검증에 실패했어요 (401: " +
+          (detail || "invalid_google_token") +
+          "). 서버의 GOOGLE_CLIENT_ID 설정을 확인해 주세요.";
       } else {
-        error.textContent = "로그인에 실패했어요. 잠시 후 다시 시도해 주세요.";
+        error.textContent =
+          "로그인에 실패했어요 (" +
+          (status || "연결 오류") +
+          ": " +
+          (detail || "unknown") +
+          "). 잠시 후 다시 시도해 주세요.";
       }
       error.classList.remove("hidden");
+      // Keep the raw cause on the element so it can be read in the browser
+      // console during a check, without changing what the screen shows.
+      error.dataset.cause =
+        "status=" + status + " detail=" + (detail || "(none)") + " relay=" + (CFG.RELAY_URL || "");
     }
   }
 
