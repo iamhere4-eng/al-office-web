@@ -297,21 +297,21 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
   letter-spacing: .04em;
   color: var(--muted);
 }
-.checklist {
+.prose .checklist {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
   gap: 9px;
 }
-.checklist li {
+.prose .checklist > li {
   position: relative;
   padding-left: 26px;
   font-size: 15.5px;
   line-height: 1.6;
   color: var(--ink-2);
 }
-.checklist li::before {
+.prose .checklist > li::before {
   content: "";
   position: absolute;
   left: 0;
@@ -322,7 +322,7 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
   border-radius: 3px;
   background: var(--paper);
 }
-.checklist b { color: var(--ink); font-weight: 700; }
+.prose .checklist b { color: var(--ink); font-weight: 700; }
 
 /* ---------- 상품 링크 ---------- */
 .picks-box {
@@ -453,7 +453,11 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
   .prose h3 { font-size: 17px; }
   .prose ul > li, .prose ol li { font-size: 16px; }
   .checklist-box, .picks-box { padding: 16px 14px 14px; border-radius: 16px; }
-  .checklist li { font-size: 15px; }
+  .prose .checklist > li { font-size: 15px; }
+  /* 좌우로 밀키지 않고 폭 안에 들어오도록 */
+  table { min-width: 0; font-size: 14.5px; }
+  th { white-space: normal; }
+  th, td { padding: 9px 10px; }
   .pick-row { padding: 14px; }
   .btn { min-height: 50px; font-size: 15.5px; padding: 12px 15px; }
   .next-read { padding: 16px; }
