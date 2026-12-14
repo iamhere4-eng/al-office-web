@@ -454,10 +454,9 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
   .prose ul > li, .prose ol li { font-size: 16px; }
   .checklist-box, .picks-box { padding: 16px 14px 14px; border-radius: 16px; }
   .prose .checklist > li { font-size: 15px; }
-  /* 좌우로 밀키지 않고 폭 안에 들어오도록 */
-  table { min-width: 0; font-size: 14.5px; }
-  th { white-space: normal; }
-  th, td { padding: 9px 10px; }
+  /* 좌우로 밀키지 않고 폭 안에 들어오게 — 단어 중간에서 끊기지 않도록 */
+  table { min-width: 0; font-size: 13.5px; }
+  th, td { padding: 8px 9px; white-space: normal; word-break: keep-all; overflow-wrap: normal; }
   .pick-row { padding: 14px; }
   .btn { min-height: 50px; font-size: 15.5px; padding: 12px 15px; }
   .next-read { padding: 16px; }
