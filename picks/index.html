@@ -608,8 +608,75 @@
     color: var(--muted);
   }
 
+  /* ---------- 가이드 전체 글 카드 ---------- */
+  .guide-articles {
+    margin: 4px 0 2px;
+    padding: 18px 16px 16px;
+    background: var(--paper-2);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-sm);
+  }
+  .guide-articles > h3 {
+    margin: 0 0 4px;
+    font-size: 13.5px;
+    font-weight: 700;
+    letter-spacing: .04em;
+    color: var(--muted);
+  }
+  .guide-articles > p {
+    margin: 0 0 14px;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+
+  .guide-article-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .guide-article {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 15px 16px 14px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+    color: var(--ink);
+    transition: border-color .15s, transform .15s;
+  }
+  .guide-article:hover { border-color: var(--accent); }
+  .guide-article:active { transform: translateY(1px); }
+  .guide-article:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .guide-article .kicker {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .09em;
+    color: var(--accent);
+  }
+  .guide-article strong {
+    font-size: 16.5px;
+    line-height: 1.45;
+    letter-spacing: -.005em;
+  }
+  .guide-article .desc {
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: var(--ink-2);
+  }
+  .guide-article .more {
+    margin-top: 3px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--accent);
+  }
+
   /* ---------- breakpoints ---------- */
   @media (min-width: 720px) {
+    .guide-article-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
     .how-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .site-head .wrap { padding-top: 56px; padding-bottom: 44px; }
@@ -875,6 +942,27 @@
       또는 광고 문구와 실제 사용 조건이 달라서입니다. 아래 네 가지는 검색으로 가장 많이 들어오면서 교체·반품이 잦은 품목입니다.
       판매처 후기가 아니라 <b>제품 표기와 규격</b>을 기준으로 정리했습니다.
     </p>
+
+    <!-- 가이드 전체 글 (2편) 바로가기 카드 -->
+    <div class="guide-articles">
+      <h3>전체 글로 읽기</h3>
+      <p>아래 요약을 한 편씩 길게 풀어 쓴 글입니다. 체크리스트와 표가 포함되어 있습니다.</p>
+      <div class="guide-article-grid">
+        <a class="guide-article" href="guides/usb-hub-powerbank/">
+          <span class="kicker">GUIDE 01 · 디지털·가전</span>
+          <strong>노트북 USB-C 멀티허브·보조배터리 고르는 기준</strong>
+          <span class="desc">PD 100W 통과와 4K 60Hz, 기내 반입 Wh와 PPS. 두 번 사지 않으려면 볼 항목만.</span>
+          <span class="more">글 읽기 →</span>
+        </a>
+        <a class="guide-article" href="guides/new-year-routine-kitchen/">
+          <span class="kicker">GUIDE 02 · 도서·생산성 / 생활·주방</span>
+          <strong>2027 다이어리 기준 + 새해 루틴 3개월 유지 체크리스트</strong>
+          <span class="desc">다이어리 고르는 기준과 루틴 설계, 주방 유리용기·텀블러 정리까지.</span>
+          <span class="more">글 읽기 →</span>
+        </a>
+      </div>
+    </div>
+
     <nav class="guide-nav" aria-label="가이드 목차">
       <a href="#guide-hub">① USB-C 멀티허브</a>
       <a href="#guide-battery">② 보조배터리 10,000mAh</a>
@@ -898,7 +986,7 @@
         <li><b>발열</b> — 충전과 화면 출력을 동시에 하면 허브가 뜨거워집니다. 알루미늄 바디와 방열 구멍이 있는 쪽이 속도 저하가 덜합니다.</li>
       </ul>
       <p class="guide-tip"><b>정리:</b> 포트 수보다 'PD 100W 통과'와 '4K 60Hz' 두 줄을 먼저 보고, 그다음에 필요한 포트를 셉니다. 충전기·모니터·저장장치를 한꺼번에 물리면 전력이 모자라 인식이 끊기는 일이 있으니, 노트북 충전은 허브의 PD 포트에 직결하는 편이 안전합니다.</p>
-      <p class="guide-more">이 기준으로 정리한 제품: <a href="#pick-01">USB-C 멀티허브 카드 보기</a></p>
+      <p class="guide-more">이 기준으로 정리한 제품: <a href="#pick-01">USB-C 멀티허브 카드 보기</a> · <a href="guides/usb-hub-powerbank/">전체 글 읽기</a></p>
     </div>
 
     <div class="guide-item" id="guide-battery">
@@ -916,7 +1004,7 @@
         <li><b>안전 인증과 표시창</b> — 국내 판매 제품은 KC 인증 표기가 있는지, 남은 용량이 보이는 표시창이 있는지 봅니다. 배터리가 부풀거나 단자가 뜨거우면 바로 교체합니다.</li>
       </ul>
       <p class="guide-tip"><b>정리:</b> '대용량' 문구보다 ① 무게 ② PPS ③ Wh(기내 반입) 세 가지를 먼저 봅니다. 여행용으로 20,000mAh를 고를 때도 100Wh를 넘지 않는지 계산해 두면 공항에서 문제가 생기지 않습니다.</p>
-      <p class="guide-more">이 기준으로 정리한 제품: <a href="#pick-02">보조배터리 카드 보기</a></p>
+      <p class="guide-more">이 기준으로 정리한 제품: <a href="#pick-02">보조배터리 카드 보기</a> · <a href="guides/usb-hub-powerbank/">전체 글 읽기</a></p>
     </div>
 
     <div class="guide-item" id="guide-kitchen">
@@ -935,7 +1023,7 @@
         <li><b>세척 표기와 부품</b> — 식기세척기 사용 가능 표기가 있는지, 리드 패킹을 따로 살 수 있는지 확인합니다. 보온 시간은 실온과 처음 넣은 물 온도 기준이라, 실제로는 6~12시간으로 보는 편이 현실적입니다.</li>
       </ul>
       <p class="guide-tip"><b>정리:</b> 용기는 '패킹이 빠지는가', 텀블러는 '입구가 넓은가' 하나만 먼저 봐도 절반은 걸러집니다. 얼린 용기를 바로 전자레인지에 넣는 식의 급격한 온도 변화는 내열유리도 깨질 수 있습니다.</p>
-      <p class="guide-more">이 기준으로 정리한 제품: <a href="#pick-03">유리 밀폐용기 카드 보기</a> · <a href="#pick-04">텀블러 카드 보기</a></p>
+      <p class="guide-more">이 기준으로 정리한 제품: <a href="#pick-03">유리 밀폐용기 카드 보기</a> · <a href="#pick-04">텀블러 카드 보기</a> · <a href="guides/new-year-routine-kitchen/">전체 글 읽기</a></p>
     </div>
 
     <div class="guide-item" id="guide-diary">
@@ -952,7 +1040,7 @@
         <li><b>실천 루틴</b> — 다이어리는 규칙이 단순할수록 오래 갑니다. 하루 할 일 3개, 주 1회 15분 위클리 점검, 월초 목표 1개 정도가 지키기 쉬운 선입니다.</li>
       </ul>
       <p class="guide-tip"><b>정리:</b> 다이어리는 표지보다 위클리 칸 크기와 펼침 상태를 봅니다. 습관은 의지보다 환경이 크게 작용하니, 눈에 보이는 자리에 두고 매일 같은 시간에 여는 편이 낫습니다. 습관 설계를 다룬 책 한 권을 함께 두면 루틴을 만드는 데 도움이 됩니다.</p>
-      <p class="guide-more">이 기준으로 정리한 제품: <a href="#pick-06">2027 다이어리 카드 보기</a> · <a href="#pick-05">습관 책 카드 보기</a></p>
+      <p class="guide-more">이 기준으로 정리한 제품: <a href="#pick-06">2027 다이어리 카드 보기</a> · <a href="#pick-05">습관 책 카드 보기</a> · <a href="guides/new-year-routine-kitchen/">전체 글 읽기</a></p>
     </div>
   </section>
 

@@ -3,7 +3,11 @@
 쿠팡 파트너스 활동 및 심사용 **공개** 추천 페이지입니다.
 배포 주소: <https://iamhere4-eng.github.io/al-office-web/picks/>
 
-* 파일 하나(`index.html`)로 동작합니다. CSS·JS가 모두 안에 들어 있어서 대시보드(`../index.html`, `../css/`, `../js/`)와 섞이지 않습니다.
+* `index.html`은 파일 하나로 동작합니다. CSS·JS가 모두 안에 들어 있어서 대시보드(`../index.html`, `../css/`, `../js/`)와 섞이지 않습니다.
+* `guides/` 아래에 선택 기준 가이드 **글 페이지 2편**이 있습니다(공용 스타일 `guides/guide.css`).
+  * `guides/usb-hub-powerbank/` — 멀티허브·보조배터리 기준
+  * `guides/new-year-routine-kitchen/` — 2027 다이어리·새해 루틴·주방 정리 기준
+  * 글을 추가하면 `index.html`의 `전체 글로 읽기` 카드와 `../sitemap.xml`에 함께 넣습니다.
 * 회원가입·로그인·개인정보 수집이 없어 심사자가 링크만 열면 바로 내용이 보입니다.
 
 > 2026-12-14 기준 6개 카드 모두 실제 파트너스 링크(`https://link.coupang.com/a/...`)로 연결되어 있습니다. 아래는 상품을 바꿀 때 쓰는 방법입니다.
