@@ -53,6 +53,7 @@ body {
     "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
   font-size: 17px;
   line-height: 1.7;
+  word-break: keep-all;
   overflow-wrap: anywhere;
   -webkit-font-smoothing: antialiased;
 }
@@ -443,7 +444,8 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
   body { font-size: 16.5px; line-height: 1.72; }
   .wrap { padding: 0 16px; }
   .site-head .wrap { padding-top: 26px; padding-bottom: 24px; }
-  .head-meta { gap: 6px 12px; font-size: 13.5px; }
+  .head-meta { gap: 2px 12px; font-size: 13.5px; flex-direction: column; }
+  .head-meta span:not(:last-child)::after { content: none; }
   .disclosure { padding: 14px 14px; font-size: 14.5px; }
   .toc { padding: 16px 16px 14px; margin-top: 22px; }
   .toc ol { font-size: 15px; padding-left: 18px; }
