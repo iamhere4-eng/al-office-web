@@ -558,7 +558,11 @@ table.cmp td { font-size: 14.5px; }
     display: block;
     min-width: 0;
   }
-  table.cmp caption { padding: 0 0 10px; }
+  table.cmp caption {
+    display: block;
+    width: 100%;
+    padding: 0 0 10px;
+  }
   table.cmp thead { display: none; }
   table.cmp tbody { display: block; }
   table.cmp tr {
