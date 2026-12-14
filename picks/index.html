@@ -347,6 +347,14 @@
 
   .card-foot { margin-top: auto; }
 
+  .linked {
+    margin: 0 0 8px;
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+  .linked b { color: var(--ink-2); font-weight: 600; }
+
   .btn {
     display: flex;
     align-items: center;
@@ -553,10 +561,9 @@
   </div>
 
   <!--
-    파트너스 링크 교체 방법
-    각 카드의 <a class="btn" href="#pending-link"> 를 실제 쿠팡 파트너스 링크로 바꾸면 바로 동작합니다.
-    예) href="https://link.coupang.com/a/XXXXXXX" rel="nofollow sponsored noopener" target="_blank"
-    바꾼 뒤에는 <span class="soon">링크 준비 중</span> 을 지워 주세요.
+    2026-12-14 쿠팡 파트너스 링크 연결 완료 — 6개 카드 모두 link.coupang.com 단축 URL로 연결됨.
+    상품을 바꿀 때는 해당 카드의 href를 새 파트너스 링크로 교체하고,
+    .linked 안의 상품명도 새 상품에 맞게 고쳐 주세요. (가격·할인율은 적지 않습니다)
   -->
   <section class="grid" aria-label="추천 상품 목록">
 
@@ -566,8 +573,8 @@
         <span class="tag">디지털·가전</span>
         <span class="rank">01</span>
       </div>
-      <h3>USB-C 멀티허브 — 7포트면 충분한 이유</h3>
-      <p class="pick"><b>한 줄 픽:</b> 포트가 2개뿐인 노트북이라면 7포트 허브 하나로 정리됩니다. 다만 <b>PD 100W 통과</b>와 <b>HDMI 60Hz</b>는 타협하지 마세요.</p>
+      <h3>USB-C 멀티허브 — 포트 수보다 PD·주사율입니다</h3>
+      <p class="pick"><b>한 줄 픽:</b> 포트가 2개뿐인 노트북이라면 허브 하나로 정리됩니다. 다만 <b>PD 100W 통과</b>와 <b>HDMI 60Hz</b>는 타협하지 마세요.</p>
       <p class="checks-title">살 때 확인할 것</p>
       <ul class="checks">
         <li><b>PD 충전 전력</b> — 100W 통과 표기. 60W 제품은 노트북 충전이 느려집니다.</li>
@@ -578,7 +585,8 @@
       </ul>
       <p class="caution">충전기·모니터·저장장치를 한 번에 물리면 전력이 모자라 인식이 끊기는 경우가 있습니다.</p>
       <div class="card-foot">
-        <a class="btn" href="#pending-link" rel="nofollow sponsored noopener">쿠팡에서 보기 <span class="soon">링크 준비 중</span></a>
+        <p class="linked">연결 상품: <b>코드웨이 USB C타입 12in1 4K 60Hz 멀티허브</b></p>
+        <a class="btn" href="https://link.coupang.com/a/js7blPGdXM" rel="nofollow sponsored noopener" target="_blank">쿠팡에서 보기</a>
       </div>
     </article>
 
@@ -600,7 +608,8 @@
       </ul>
       <p class="caution">'대용량' 문구만 보고 사면 무게 때문에 결국 안 들고 다니게 됩니다.</p>
       <div class="card-foot">
-        <a class="btn" href="#pending-link" rel="nofollow sponsored noopener">쿠팡에서 보기 <span class="soon">링크 준비 중</span></a>
+        <p class="linked">연결 상품: <b>로랜텍 LCD 디스플레이 PPS 초고속충전 보조배터리 10,000mAh (RC-33W)</b></p>
+        <a class="btn" href="https://link.coupang.com/a/js7gzEiQSW" rel="nofollow sponsored noopener" target="_blank">쿠팡에서 보기</a>
       </div>
     </article>
 
@@ -622,7 +631,8 @@
       </ul>
       <p class="caution">얼린 용기를 바로 전자레인지에 넣으면 온도차로 깨질 수 있습니다.</p>
       <div class="card-foot">
-        <a class="btn" href="#pending-link" rel="nofollow sponsored noopener">쿠팡에서 보기 <span class="soon">링크 준비 중</span></a>
+        <p class="linked">연결 상품: <b>네오플램 클린 내열유리 반찬통 밀폐용기 혼합 8P세트</b></p>
+        <a class="btn" href="https://link.coupang.com/a/js7h7JQers" rel="nofollow sponsored noopener" target="_blank">쿠팡에서 보기</a>
       </div>
     </article>
 
@@ -633,7 +643,7 @@
         <span class="rank">04</span>
       </div>
       <h3>스테인리스 텀블러 — 매일 씻을 거면 입구가 넓어야 합니다</h3>
-      <p class="pick"><b>한 줄 픽:</b> 사무실·차량에서 매일 쓰는 텀블러는 <b>입구가 넓고 패킹이 분리되는 500ml 이하</b>가 실사용 만족도가 높습니다.</p>
+      <p class="pick"><b>한 줄 픽:</b> 사무실·차량에서 매일 쓰는 텀블러는 <b>입구가 넓고 패킹이 분리되는 머그형 600ml 안팎</b>이 실사용 만족도가 높습니다.</p>
       <p class="checks-title">살 때 확인할 것</p>
       <ul class="checks">
         <li><b>이중 진공 구조</b> — 단층 제품은 보온이 되지 않고 겉면에 물이 맺힙니다.</li>
@@ -644,7 +654,8 @@
       </ul>
       <p class="caution">입구가 좁은 병형 텀블러는 세척이 어려워 냄새가 남기 쉽습니다.</p>
       <div class="card-foot">
-        <a class="btn" href="#pending-link" rel="nofollow sponsored noopener">쿠팡에서 보기 <span class="soon">링크 준비 중</span></a>
+        <p class="linked">연결 상품: <b>락앤락 메트로 머그 텀블러 600ml</b></p>
+        <a class="btn" href="https://link.coupang.com/a/js7j68WHKe" rel="nofollow sponsored noopener" target="_blank">쿠팡에서 보기</a>
       </div>
     </article>
 
@@ -665,7 +676,8 @@
       </ul>
       <p class="caution">요약본만 읽으면 사례가 빠져 실행까지 이어지기 어렵습니다.</p>
       <div class="card-foot">
-        <a class="btn" href="#pending-link" rel="nofollow sponsored noopener">쿠팡에서 보기 <span class="soon">링크 준비 중</span></a>
+        <p class="linked">연결 상품: <b>《아주 작은 습관의 힘》 50만 부 기념 스페셜 에디션</b></p>
+        <a class="btn" href="https://link.coupang.com/a/js7lQFnljE" rel="nofollow sponsored noopener" target="_blank">쿠팡에서 보기</a>
       </div>
     </article>
 
@@ -675,19 +687,20 @@
         <span class="tag">도서·생산성</span>
         <span class="rank">06</span>
       </div>
-      <h3>종이 다이어리 — 먼슬리+위클리 조합이 무난합니다</h3>
+      <h3>종이 다이어리 — 먼슬리·위클리 조합이 무난합니다</h3>
       <p class="pick"><b>한 줄 픽:</b> 앱으로 안 잡히는 일정은 종이 한 권이 낫습니다. <b>180도로 펼쳐지고 평량 100g 이상</b>이면 충분합니다.</p>
       <p class="checks-title">살 때 확인할 것</p>
       <ul class="checks">
         <li><b>평량</b> — 100g 이상이어야 볼펜·형광펜이 비치지 않습니다.</li>
         <li><b>제본</b> — 180도 펼침(스프링·무선) 여부. 책상에서 한 손으로 씁니다.</li>
-        <li><b>시작 월</b> — 12월·1월 시작인지, 학기형(3월)인지 확인.</li>
+        <li><b>연도 표기</b> — 2027년 날짜형인지, 만년형인지 확인.</li>
         <li><b>칸 크기</b> — 주간 칸이 너무 좁으면 결국 안 씁니다.</li>
         <li><b>부록</b> — 메모 페이지·스티커보다 '월간 요약' 페이지가 실사용에 도움이 됩니다.</li>
       </ul>
       <p class="caution">두꺼운 다이어리는 들고 다니기 부담스러워 책상에만 남습니다.</p>
       <div class="card-foot">
-        <a class="btn" href="#pending-link" rel="nofollow sponsored noopener">쿠팡에서 보기 <span class="soon">링크 준비 중</span></a>
+        <p class="linked">연결 상품: <b>인디고 2027 오피셜 A5 위클리 업무용 다이어리</b></p>
+        <a class="btn" href="https://link.coupang.com/a/js7nyyhN3k" rel="nofollow sponsored noopener" target="_blank">쿠팡에서 보기</a>
       </div>
     </article>
 
@@ -718,7 +731,7 @@
   <section class="note" aria-labelledby="note-title">
     <h2 id="note-title">가격과 링크에 대해</h2>
     <p>이 페이지에는 가격과 할인율을 적지 않습니다. 쿠폰과 판매 시점에 따라 달라지기 때문에, 정확한 금액은 상품 페이지에서 확인하시는 편이 안전합니다.</p>
-    <p>상품 버튼은 실제 판매 페이지로 연결됩니다. 연결이 준비되지 않은 항목은 버튼을 눌렀을 때 안내 문구가 표시됩니다.</p>
+    <p>상품 버튼 6개 모두 실제 쿠팡 상품 페이지(파트너스 링크)로 연결되어 있고, 누르면 새 창에서 열립니다.</p>
     <p>이 페이지는 회원가입도, 개인정보 입력도 받지 않습니다. 외부 판매 페이지로 이동한 뒤의 정보 처리는 해당 사이트의 정책을 따릅니다.</p>
   </section>
 
@@ -777,16 +790,7 @@
       });
     });
 
-    // 아직 파트너스 링크가 없는 버튼: 페이지 이동 대신 안내
-    Array.prototype.forEach.call(
-      document.querySelectorAll('a[href="#pending-link"]'),
-      function (link) {
-        link.addEventListener('click', function (e) {
-          e.preventDefault();
-          showToast('이 상품의 쿠팡 링크를 준비 중입니다. 곧 실제 상품 페이지로 연결됩니다.');
-        });
-      }
-    );
+    // 6개 카드 모두 실제 파트너스 링크로 연결되어 있어 안내용 처리는 두지 않습니다.
   })();
 </script>
 </body>
