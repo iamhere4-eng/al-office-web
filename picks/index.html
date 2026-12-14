@@ -330,23 +330,19 @@
     margin: 0 0 18px;
     font-size: 14.5px;
     color: var(--muted);
-    padding-left: 22px;
+    padding-left: 20px;
     position: relative;
   }
   .caution::before {
-    content: "!";
+    content: "";
     position: absolute;
-    left: 3px;
-    top: 1px;
-    width: 15px;
-    height: 15px;
-    display: grid;
-    place-items: center;
-    font-size: 11px;
-    font-weight: 800;
-    border-radius: 50%;
-    border: 1.5px solid var(--clay);
-    color: var(--clay);
+    left: 2px;
+    top: .52em;
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 9px solid var(--clay);
   }
 
   .card-foot { margin-top: auto; }
