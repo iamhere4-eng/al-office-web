@@ -189,6 +189,20 @@
   .disclosure p { margin: 0; }
   .disclosure p + p { margin-top: 6px; font-size: 14.5px; color: var(--muted); }
 
+  /* ---------- 헤더 가이드 바로가기 ---------- */
+  .head-links {
+    margin: 14px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 10px;
+    font-size: 14.5px;
+    color: var(--muted);
+  }
+  .head-links a { font-weight: 600; text-decoration: none; }
+  .head-links a:hover { text-decoration: underline; }
+  .head-links span[aria-hidden="true"] { color: var(--line-strong); }
+
   /* ---------- filters ---------- */
   .toolbar {
     position: sticky;
@@ -389,6 +403,14 @@
     color: var(--muted);
   }
   .linked b { color: var(--ink-2); font-weight: 600; }
+
+  .to-guide {
+    margin: 0 0 12px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .to-guide a { font-weight: 700; text-decoration: none; }
+  .to-guide a:hover { text-decoration: underline; }
 
   .btn {
     display: flex;
@@ -740,6 +762,13 @@
       <p><strong>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong></p>
       <p>상품 선택과 순서는 이 페이지의 기준에 따라 정리했고, 가격·재고는 판매처에서 확인해 주세요.</p>
     </div>
+
+    <p class="head-links">
+      <span>고르는 기준 전체 글:</span>
+      <a href="guides/usb-hub-powerbank/">USB-C 멀티허브·보조배터리</a>
+      <span aria-hidden="true">·</span>
+      <a href="guides/new-year-routine-kitchen/">2027 다이어리·새해 루틴·주방 정리</a>
+    </p>
   </div>
 </header>
 
@@ -787,6 +816,7 @@
       <p class="caution">충전기·모니터·저장장치를 한 번에 물리면 전력이 모자라 인식이 끊기는 경우가 있습니다.</p>
       <div class="card-foot">
         <p class="linked">연결 상품: <b>코드웨이 USB C타입 12in1 4K 60Hz 멀티허브</b></p>
+        <p class="to-guide"><a href="guides/usb-hub-powerbank/">고르는 기준 전체 글 보기 →</a></p>
         <a class="btn" href="https://link.coupang.com/a/js7blPGdXM" rel="nofollow sponsored noopener" target="_blank">쿠팡에서 보기</a>
       </div>
     </article>
@@ -810,6 +840,7 @@
       <p class="caution">'대용량' 문구만 보고 사면 무게 때문에 결국 안 들고 다니게 됩니다.</p>
       <div class="card-foot">
         <p class="linked">연결 상품: <b>로랜텍 LCD 디스플레이 PPS 초고속충전 보조배터리 10,000mAh (RC-33W)</b></p>
+        <p class="to-guide"><a href="guides/usb-hub-powerbank/">고르는 기준 전체 글 보기 →</a></p>
         <a class="btn" href="https://link.coupang.com/a/js7gzEiQSW" rel="nofollow sponsored noopener" target="_blank">쿠팡에서 보기</a>
       </div>
     </article>
@@ -833,6 +864,7 @@
       <p class="caution">얼린 용기를 바로 전자레인지에 넣으면 온도차로 깨질 수 있습니다.</p>
       <div class="card-foot">
         <p class="linked">연결 상품: <b>네오플램 클린 내열유리 반찬통 밀폐용기 혼합 8P세트</b></p>
+        <p class="to-guide"><a href="guides/new-year-routine-kitchen/">고르는 기준 전체 글 보기 →</a></p>
         <a class="btn" href="https://link.coupang.com/a/js7h7JQers" rel="nofollow sponsored noopener" target="_blank">쿠팡에서 보기</a>
       </div>
     </article>
@@ -856,6 +888,7 @@
       <p class="caution">입구가 좁은 병형 텀블러는 세척이 어려워 냄새가 남기 쉽습니다.</p>
       <div class="card-foot">
         <p class="linked">연결 상품: <b>락앤락 메트로 머그 텀블러 600ml</b></p>
+        <p class="to-guide"><a href="guides/new-year-routine-kitchen/">고르는 기준 전체 글 보기 →</a></p>
         <a class="btn" href="https://link.coupang.com/a/js7j68WHKe" rel="nofollow sponsored noopener" target="_blank">쿠팡에서 보기</a>
       </div>
     </article>
@@ -878,6 +911,7 @@
       <p class="caution">요약본만 읽으면 사례가 빠져 실행까지 이어지기 어렵습니다.</p>
       <div class="card-foot">
         <p class="linked">연결 상품: <b>《아주 작은 습관의 힘》 50만 부 기념 스페셜 에디션</b></p>
+        <p class="to-guide"><a href="guides/new-year-routine-kitchen/">루틴 설계·다이어리 기준 보기 →</a></p>
         <a class="btn" href="https://link.coupang.com/a/js7lQFnljE" rel="nofollow sponsored noopener" target="_blank">쿠팡에서 보기</a>
       </div>
     </article>
@@ -901,6 +935,7 @@
       <p class="caution">두꺼운 다이어리는 들고 다니기 부담스러워 책상에만 남습니다.</p>
       <div class="card-foot">
         <p class="linked">연결 상품: <b>인디고 2027 오피셜 A5 위클리 업무용 다이어리</b></p>
+        <p class="to-guide"><a href="guides/new-year-routine-kitchen/">고르는 기준 전체 글 보기 →</a></p>
         <a class="btn" href="https://link.coupang.com/a/js7nyyhN3k" rel="nofollow sponsored noopener" target="_blank">쿠팡에서 보기</a>
       </div>
     </article>
