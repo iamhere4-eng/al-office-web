@@ -448,6 +448,42 @@
   .to-guide a { font-weight: 700; text-decoration: none; }
   .to-guide a:hover { text-decoration: underline; }
 
+  /* ---------- 대안 링크 (비추천 대상 전용) ---------- */
+  .alt-links {
+    margin: 0 0 14px;
+    padding: 11px 13px;
+    background: var(--paper-2);
+    border: 1px dashed var(--line-strong);
+    border-radius: var(--radius-sm);
+  }
+  .alt-links .alt-title {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .02em;
+    color: var(--muted);
+  }
+  .alt-links a {
+    display: block;
+    padding: 9px 0;
+    font-size: 14.5px;
+    line-height: 1.5;
+    font-weight: 700;
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--line);
+  }
+  .alt-links a:last-child { border-bottom: 0; padding-bottom: 2px; }
+  .alt-links a:hover { text-decoration: underline; }
+  .alt-links a .sub {
+    display: block;
+    margin-top: 2px;
+    font-size: 13.5px;
+    font-weight: 400;
+    color: var(--muted);
+  }
+
   .btn {
     display: flex;
     align-items: center;
@@ -898,9 +934,11 @@
 
     <p class="head-links">
       <span>고르는 기준 전체 글:</span>
-      <a href="guides/usb-hub-powerbank/">USB-C 멀티허브·보조배터리</a>
+      <a href="guides/usb-hub/">USB-C 멀티허브 3후보</a>
       <span aria-hidden="true">·</span>
-      <a href="guides/new-year-routine-kitchen/">2027 다이어리·새해 루틴·주방 정리</a>
+      <a href="guides/powerbank/">보조배터리 3후보</a>
+      <span aria-hidden="true">·</span>
+      <a href="guides/new-year-routine-kitchen/">2027 다이어리·새해 루틴·주방</a>
     </p>
   </div>
 </header>
@@ -969,6 +1007,11 @@
       <h3>USB-C 멀티허브 — 외부 모니터를 붙이는지가 기준입니다</h3>
       <p class="pick"><b>한 줄 픽:</b> 외부 4K 모니터를 사용한다면 60Hz 지원 여부를, 허브를 통해 노트북까지 충전한다면 실제 전달 출력을 확인하세요. 마우스와 USB 메모리만 연결한다면 기본형으로도 충분합니다.</p>
       <p class="fit"><span class="lbl">이런 분은 비추천</span> 충전기 출력이 45W 이하이거나 외부 모니터를 붙이지 않는 분 — 포트 수가 적은 모델로도 충분합니다.</p>
+      <div class="alt-links">
+        <span class="alt-title">비추천에 해당한다면 이쪽으로</span>
+        <a href="https://link.coupang.com/a/juTm3YHJOm" rel="nofollow sponsored noopener" target="_blank" data-pick-id="hub-basic" data-pick-pos="picks/card-01-alt" data-pick-role="alternative">실속형 · 오리코 C타입 4 in 1 PD 60W 허브 →<span class="sub">모니터 없이 마우스·USB·외장 SSD만 쓴다면 4포트·PD 60W로 충분해요</span></a>
+        <a href="guides/usb-hub/">허브 3후보 비교표 보기 →<span class="sub">실속형·균형형·특화형을 같은 기준으로 정리한 전용 가이드</span></a>
+      </div>
       <p class="checks-title">살 때 확인할 것</p>
       <ul class="checks">
         <li><b>전달 출력</b> — 'PD 100W'는 받는 최대 입력입니다. 노트북에 들어가는 출력은 85~90W 안팎으로 낮아집니다.</li>
@@ -979,8 +1022,8 @@
       <p class="caution">충전기·모니터·저장장치를 한꺼번에 물리면 전력이 모자라 인식이 끊길 수 있습니다.</p>
       <div class="card-foot">
         <p class="linked">연결 상품: <b>코드웨이 USB C타입 12in1 4K 60Hz 멀티허브</b></p>
-        <p class="to-guide"><a href="guides/usb-hub-powerbank/">고르는 기준 전체 글 보기 →</a></p>
-        <a class="btn" href="https://link.coupang.com/a/js7blPGdXM" rel="nofollow sponsored noopener" target="_blank">12in1 포트 구성과 현재 가격 확인하기 →</a>
+        <p class="to-guide"><a href="guides/usb-hub/">허브 전용 가이드: 실속·균형·특화 3후보 비교 →</a></p>
+        <a class="btn" href="https://link.coupang.com/a/js7blPGdXM" rel="nofollow sponsored noopener" target="_blank" data-pick-id="hub-pro" data-pick-pos="picks/card-01" data-pick-role="primary">12in1 포트 구성과 현재 가격 확인하기 →</a>
       </div>
     </article>
 
@@ -996,6 +1039,12 @@
       <h3>보조배터리 — 20,000mAh가 늘 정답은 아닙니다</h3>
       <p class="pick"><b>한 줄 픽:</b> 들고 다니는 용도면 <b>10,000mAh + PD 30W</b>, 여행·노트북 충전이면 20,000mAh입니다. 무게 차이가 체감보다 큽니다.</p>
       <p class="fit"><span class="lbl">이런 분은 비추천</span> 노트북을 이것 하나로 충전하려는 분, 여행에서 폰을 여러 번 채워야 하는 분 — 20,000mAh(약 74Wh) 쪽이 맞습니다.</p>
+      <div class="alt-links">
+        <span class="alt-title">비추천에 해당한다면 이쪽으로</span>
+        <a href="https://link.coupang.com/a/juTuVysqjc" rel="nofollow sponsored noopener" target="_blank" data-pick-id="pb-20000" data-pick-pos="picks/card-02-alt" data-pick-role="alternative">고출력 특화형 · 모루이 65W 20,000mAh PD PPS →<span class="sub">노트북까지 충전하고 여행에서 여러 번 채운다면 65W·20,000mAh(약 74Wh)</span></a>
+        <a href="https://link.coupang.com/a/juTsS6TWVM" rel="nofollow sponsored noopener" target="_blank" data-pick-id="pb-5000" data-pick-pos="picks/card-02-alt2" data-pick-role="alternative">초경량 실속형 · 현대티앤알 5,000mAh 도킹형 →<span class="sub">짧게 나가며 폰을 한 번 채우는 정도라면 가벼운 5,000mAh</span></a>
+        <a href="guides/powerbank/">보조배터리 3후보 비교표 보기 →<span class="sub">5,000·10,000·20,000mAh를 무게·PPS·Wh로 정리한 전용 가이드</span></a>
+      </div>
       <p class="checks-title">살 때 확인할 것</p>
       <ul class="checks">
         <li><b>무게와 용량</b> — 10,000mAh는 180~220g, 20,000mAh는 350~450g. 들고 다닐 거면 10,000mAh입니다.</li>
@@ -1006,8 +1055,8 @@
       <p class="caution">'대용량' 문구만 보고 사면 무게 때문에 결국 안 들고 다니게 됩니다.</p>
       <div class="card-foot">
         <p class="linked">연결 상품: <b>로랜텍 LCD 디스플레이 PPS 초고속충전 보조배터리 10,000mAh (RC-33W)</b></p>
-        <p class="to-guide"><a href="guides/usb-hub-powerbank/">고르는 기준 전체 글 보기 →</a></p>
-        <a class="btn" href="https://link.coupang.com/a/js7gzEiQSW" rel="nofollow sponsored noopener" target="_blank">실제 무게와 충전 사양 확인하기 →</a>
+        <p class="to-guide"><a href="guides/powerbank/">보조배터리 전용 가이드: 3후보 비교 →</a></p>
+        <a class="btn" href="https://link.coupang.com/a/js7gzEiQSW" rel="nofollow sponsored noopener" target="_blank" data-pick-id="pb-10000" data-pick-pos="picks/card-02" data-pick-role="primary">실제 무게와 충전 사양 확인하기 →</a>
       </div>
     </article>
 
@@ -1033,7 +1082,7 @@
       <div class="card-foot">
         <p class="linked">연결 상품: <b>네오플램 클린 내열유리 반찬통 밀폐용기 혼합 8P세트</b></p>
         <p class="to-guide"><a href="guides/new-year-routine-kitchen/">고르는 기준 전체 글 보기 →</a></p>
-        <a class="btn" href="https://link.coupang.com/a/js7h7JQers" rel="nofollow sponsored noopener" target="_blank">내열유리 표기와 패킹 분리 구조 확인하기 →</a>
+        <a class="btn" href="https://link.coupang.com/a/js7h7JQers" rel="nofollow sponsored noopener" target="_blank" data-pick-id="glass-8p" data-pick-pos="picks/card-03" data-pick-role="primary">내열유리 표기와 패킹 분리 구조 확인하기 →</a>
       </div>
     </article>
 
@@ -1059,7 +1108,7 @@
       <div class="card-foot">
         <p class="linked">연결 상품: <b>락앤락 메트로 머그 텀블러 600ml</b></p>
         <p class="to-guide"><a href="guides/new-year-routine-kitchen/">고르는 기준 전체 글 보기 →</a></p>
-        <a class="btn" href="https://link.coupang.com/a/js7j68WHKe" rel="nofollow sponsored noopener" target="_blank">입구 넓이와 식기세척기 표기 확인하기 →</a>
+        <a class="btn" href="https://link.coupang.com/a/js7j68WHKe" rel="nofollow sponsored noopener" target="_blank" data-pick-id="tumbler-600" data-pick-pos="picks/card-04" data-pick-role="primary">입구 넓이와 식기세척기 표기 확인하기 →</a>
       </div>
     </article>
 
@@ -1085,7 +1134,7 @@
       <div class="card-foot">
         <p class="linked">연결 상품: <b>《아주 작은 습관의 힘》 50만 부 기념 스페셜 에디션</b></p>
         <p class="to-guide"><a href="guides/new-year-routine-kitchen/">루틴 설계·다이어리 기준 보기 →</a></p>
-        <a class="btn" href="https://link.coupang.com/a/js7lQFnljE" rel="nofollow sponsored noopener" target="_blank">목차와 출간판형 확인하기 →</a>
+        <a class="btn" href="https://link.coupang.com/a/js7lQFnljE" rel="nofollow sponsored noopener" target="_blank" data-pick-id="book-habits" data-pick-pos="picks/card-05" data-pick-role="primary">목차와 출간판형 확인하기 →</a>
       </div>
     </article>
 
@@ -1112,7 +1161,7 @@
       <div class="card-foot">
         <p class="linked">연결 상품: <b>인디고 2027 오피셜 A5 위클리 업무용 다이어리</b></p>
         <p class="to-guide"><a href="guides/new-year-routine-kitchen/">고르는 기준 전체 글 보기 →</a></p>
-        <a class="btn" href="https://link.coupang.com/a/js7nyyhN3k" rel="nofollow sponsored noopener" target="_blank">2027 날짜형·A5 구성과 현재 가격 확인하기 →</a>
+        <a class="btn" href="https://link.coupang.com/a/js7nyyhN3k" rel="nofollow sponsored noopener" target="_blank" data-pick-id="diary-2027" data-pick-pos="picks/card-06" data-pick-role="primary">2027 날짜형·A5 구성과 현재 가격 확인하기 →</a>
       </div>
     </article>
 
@@ -1176,6 +1225,7 @@
     <p>이 페이지에는 가격과 할인율을 적지 않습니다. 쿠폰과 판매 시점에 따라 달라지기 때문에, 정확한 금액은 상품 페이지에서 확인하시는 편이 안전합니다.</p>
     <p>상품 버튼 6개 모두 실제 쿠팡 상품 페이지(파트너스 링크)로 연결되어 있고, 누르면 새 창에서 열립니다.</p>
     <p>이 페이지는 회원가입도, 개인정보 입력도 받지 않습니다. 외부 판매 페이지로 이동한 뒤의 정보 처리는 해당 사이트의 정책을 따릅니다.</p>
+    <p>어느 카드의 링크가 눌렸는지 횟수만 익명으로 세어 다음 글의 순서를 정하는 데 씁니다. 쿠키를 만들지 않고, 이용자 ID·기기 정보를 따로 보내지 않습니다.</p>
   </section>
 
   <!-- 실패 줄이는 선택 기준 가이드 (롱테일 검색 유입 · 하단 공정위 문구 위) -->
@@ -1192,14 +1242,26 @@
       <h3>전체 글로 읽기</h3>
       <p>아래 요약을 한 편씩 길게 풀어 쓴 글이에요. 사기 전에 하나씩 짚어 볼 체크리스트와 비교 표도 함께 담았습니다.</p>
       <div class="guide-article-grid">
-        <a class="guide-article" href="guides/usb-hub-powerbank/">
+        <a class="guide-article" href="guides/usb-hub/">
           <span class="kicker">GUIDE 01 · 디지털·가전</span>
-          <strong>노트북 USB-C 멀티허브·보조배터리 고르는 기준</strong>
-          <span class="desc">카페에서 충전이 안 되던 이유부터. PD 100W·4K 60Hz·기내 반입 Wh까지, 사기 전에 볼 것만.</span>
+          <strong>USB-C 멀티허브 — 실속형·균형형·특화형 3후보 비교</strong>
+          <span class="desc">충전기 출력과 모니터 사용 여부로 후보를 좁히는 법. PD 전달 출력·4K 60Hz 표기 읽기.</span>
+          <span class="more">글 읽기 →</span>
+        </a>
+        <a class="guide-article" href="guides/powerbank/">
+          <span class="kicker">GUIDE 02 · 디지털·가전</span>
+          <strong>보조배터리 — 5,000·10,000·20,000mAh 3후보 비교</strong>
+          <span class="desc">용량 숫자보다 무게. PPS·실사용 충전량·기내 반입(Wh) 기준으로 정리했어요.</span>
+          <span class="more">글 읽기 →</span>
+        </a>
+        <a class="guide-article" href="guides/usb-hub-powerbank/">
+          <span class="kicker">GUIDE 03 · 디지털·가전 (통합)</span>
+          <strong>충전기를 꽂았는데 배터리가 줄 때 — 허브·보조배터리 통합 글</strong>
+          <span class="desc">두 주제를 한 편으로 읽는 원래 글. 스펙·용도 비교표와 판매 페이지 대조 항목까지.</span>
           <span class="more">글 읽기 →</span>
         </a>
         <a class="guide-article" href="guides/new-year-routine-kitchen/">
-          <span class="kicker">GUIDE 02 · 도서·생산성 / 생활·주방</span>
+          <span class="kicker">GUIDE 04 · 도서·생산성 / 생활·주방</span>
           <strong>2027 다이어리 기준 + 새해 루틴, 2월에 안 멈추는 법</strong>
           <span class="desc">2월에 덮어 버리는 이유부터. 다이어리 칸 고르기, 루틴 설계, 주방 용기·텀블러까지.</span>
           <span class="more">글 읽기 →</span>
@@ -1346,5 +1408,6 @@
     // 6개 카드 모두 실제 파트너스 링크로 연결되어 있어 안내용 처리는 두지 않습니다.
   })();
 </script>
+<script src="pick-track.js" defer></script>
 </body>
 </html>
