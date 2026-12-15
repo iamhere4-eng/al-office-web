@@ -363,6 +363,29 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
   line-height: 1.6;
   color: var(--muted);
 }
+
+/* ---------- 상품 이미지 (쿠팡 파트너스 공식 제공) ---------- */
+.item-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 12px;
+}
+.item-head > p.qp-name,
+.item-head > p.pick-name {
+  margin: 0;
+  min-width: 0;
+}
+.item-thumb {
+  flex: none;
+  width: 76px;
+  height: 76px;
+  padding: 4px;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
 .btn {
   display: flex;
   align-items: center;
